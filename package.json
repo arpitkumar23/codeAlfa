@@ -4,8 +4,9 @@
   "description": "Backend with Arpit",
   "main": "server.js",
   "type": "module",
-  "scripts": {
-    "dev": "nodemon -r dotenv/config src/index.js"
+   "scripts": {
+    "dev": "nodemon -r dotenv/config src/index.js",
+    "start": "node -r dotenv/config src/index.js"
   },
   "author": "Arpit Kumar",
   "license": "ISC",
